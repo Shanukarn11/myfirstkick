@@ -1,0 +1,15 @@
+{
+  "short_name": "MyFirstKick",
+  "name": "MyFirstKick — Connecting Football Talent With Opportunity",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#050c1a",
+  "background_color": "#050c1a"
+}
