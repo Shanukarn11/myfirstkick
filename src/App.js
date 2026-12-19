@@ -1,8 +1,10 @@
 import React from "react";
-import WhoWeAre from "./pages/WhoWeAre";
+import "./styles/tokens.css";
+import "./styles/global.css";
+import HomePage from "./pages/HomePage";
 
 function App() {
-  return <WhoWeAre />;
+  return <HomePage />;
 }
 
 export default App;
