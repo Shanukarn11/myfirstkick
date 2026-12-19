@@ -1,0 +1,24 @@
+.section {
+  position: relative;
+  padding: var(--section-py) 1.25rem;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.default {
+  background-color: var(--bg-navy);
+}
+
+.dark {
+  background-color: var(--bg-void);
+}
+
+.elevated {
+  background: linear-gradient(180deg, var(--bg-navy) 0%, var(--bg-surface) 100%);
+}
